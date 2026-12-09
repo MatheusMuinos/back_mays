@@ -1,0 +1,19 @@
+{
+  "name": "back-mays",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.13"
+  },
+  "scripts": {
+    "start": "node src/server.mjs",
+    "manage": "node scripts/manage.mjs",
+    "backup": "node scripts/backup.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "admin:owner": "node scripts/admin-password.mjs",
+    "admin:password": "node scripts/admin-password.mjs"
+  },
+  "dependencies": {
+    "nodemailer": "^10.6.5"
+  }
+}

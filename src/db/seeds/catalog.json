@@ -1,0 +1,65 @@
+[
+  {
+    "id": "buque-jardim",
+    "name": "Buquê Jardim Rosado",
+    "description": "Rosas em tons suaves, flores claras e folhagens em uma composição delicada. Uma escolha para aniversários e agradecimentos.",
+    "priceCents": 12990,
+    "image": "/flor-jardim.jpg",
+    "category": "Buquês",
+    "inStock": true
+  },
+  {
+    "id": "arranjo-astromelias",
+    "name": "Arranjo de Astromélias",
+    "description": "Astromélias claras com folhagens em um vaso de cerâmica. Um presente que já chega pronto para enfeitar a casa.",
+    "priceCents": 10990,
+    "image": "/flor-astromelias.jpg",
+    "category": "Arranjos",
+    "inStock": true
+  },
+  {
+    "id": "buque-girassois",
+    "name": "Buquê de Girassóis",
+    "description": "Girassóis dourados e folhagens em embalagem kraft. Para celebrar uma conquista ou alegrar o dia de alguém.",
+    "priceCents": 9990,
+    "image": "/flor-girassois.jpg",
+    "category": "Buquês",
+    "inStock": true
+  },
+  {
+    "id": "buque-rosas-vermelhas",
+    "name": "Buquê de Rosas Vermelhas",
+    "description": "Rosas vermelhas e eucalipto em embalagem kraft. Uma composição clássica para declarações e aniversários de casal.",
+    "priceCents": 15990,
+    "image": "/flor-rosas.jpg",
+    "category": "Buquês",
+    "inStock": true
+  },
+  {
+    "id": "orquidea-branca",
+    "name": "Orquídea Branca",
+    "description": "Orquídea Phalaenopsis branca em cachepô cerâmico. Um presente delicado para iluminar a casa.",
+    "priceCents": 16990,
+    "image": "/flor-orquidea.jpg",
+    "category": "Plantas",
+    "inStock": true
+  },
+  {
+    "id": "cesta-carinho",
+    "name": "Cesta Flores e Chocolate",
+    "description": "Flores rosadas e chocolates em uma cesta de fibras naturais, finalizada com laço.",
+    "priceCents": 18990,
+    "image": "/flor-cesta.jpg",
+    "category": "Cestas",
+    "inStock": true
+  },
+  {
+    "id": "arranjo-campestre",
+    "name": "Arranjo Campestre",
+    "description": "Lisianthus lilases, margaridas brancas e folhagens em vaso de cerâmica. Um arranjo leve, com jeito de flor recém-colhida.",
+    "priceCents": 13990,
+    "image": "/flor-campestre.jpg",
+    "category": "Arranjos",
+    "inStock": true
+  }
+]
